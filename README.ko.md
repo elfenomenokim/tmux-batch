@@ -8,6 +8,7 @@ tmux 명령 여러 개를 tmux 한 번 실행으로 돌리고, 명령마다 결�
 
 [English](README.md) · Rust
 
+[![crates.io](https://img.shields.io/crates/v/tmux-batch)](https://crates.io/crates/tmux-batch)
 [![license](https://img.shields.io/github/license/elfenomenokim/tmux-batch)](LICENSE)
 [![tests](https://github.com/elfenomenokim/tmux-batch/actions/workflows/tests.yml/badge.svg)](https://github.com/elfenomenokim/tmux-batch/actions/workflows/tests.yml)
 
@@ -28,7 +29,7 @@ Apple M5 Pro, tmux 3.5a에서 30회 측정했습니다([docs/bench/result.json](
 ## 설치
 
 ```sh
-cargo install --git https://github.com/elfenomenokim/tmux-batch --locked
+cargo install tmux-batch --locked
 ```
 
 Rust와 tmux가 필요합니다. macOS와 tmux 3.5a에서 실행해 확인했고, CI 워크플로는 Ubuntu와 macOS를
@@ -38,7 +39,7 @@ Rust와 tmux가 필요합니다. macOS와 tmux 3.5a에서 실행해 확인했고
 
 ```toml
 [dependencies]
-tmux-batch = { git = "https://github.com/elfenomenokim/tmux-batch" }
+tmux-batch = "0.1"
 ```
 
 ## 빠른 시작

@@ -6,7 +6,9 @@ description = "A command-line tool and library that runs several tmux commands i
 license = "MIT"
 repository = "https://github.com/elfenomenokim/tmux-batch"
 readme = "README.md"
-publish = false
+keywords = ["tmux", "terminal", "cli", "automation", "batch"]
+categories = ["command-line-utilities"]
+include = ["src/**/*.rs", "tests/*.rs", "Cargo.toml", "Cargo.lock", "README.md", "LICENSE", "CHANGELOG.md"]
 
 [workspace]
 

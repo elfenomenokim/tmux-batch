@@ -8,6 +8,7 @@ A command-line tool and Rust library that runs several tmux commands in one tmux
 
 [한국어](README.ko.md) · Rust
 
+[![crates.io](https://img.shields.io/crates/v/tmux-batch)](https://crates.io/crates/tmux-batch)
 [![license](https://img.shields.io/github/license/elfenomenokim/tmux-batch)](LICENSE)
 [![tests](https://github.com/elfenomenokim/tmux-batch/actions/workflows/tests.yml/badge.svg)](https://github.com/elfenomenokim/tmux-batch/actions/workflows/tests.yml)
 
@@ -28,7 +29,7 @@ an Apple M5 Pro with tmux 3.5a ([docs/bench/result.json](docs/bench/result.json)
 ## Install
 
 ```sh
-cargo install --git https://github.com/elfenomenokim/tmux-batch --locked
+cargo install tmux-batch --locked
 ```
 
 You need Rust and tmux. We ran it on macOS with tmux 3.5a. The CI workflow targets Ubuntu and macOS.
@@ -37,7 +38,7 @@ As a library:
 
 ```toml
 [dependencies]
-tmux-batch = { git = "https://github.com/elfenomenokim/tmux-batch" }
+tmux-batch = "0.1"
 ```
 
 ## Quick start

@@ -8,7 +8,7 @@
    - `cargo --version` prints a version. If not, install Rust from https://rustup.rs.
 2. Install:
    ```sh
-   cargo install --git https://github.com/elfenomenokim/tmux-batch --locked
+   cargo install tmux-batch --locked
    ```
 3. Steps only the person can do: typing their password if `sudo apt-get` asks. Say: "Please enter
    your password so I can install tmux."
