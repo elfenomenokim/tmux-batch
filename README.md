@@ -21,7 +21,7 @@ an Apple M5 Pro with tmux 3.5a ([docs/bench/result.json](docs/bench/result.json)
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elfenomenokim/tmux-batch/main/docs/demo/result-dark.png">
-    <img src="https://raw.githubusercontent.com/elfenomenokim/tmux-batch/main/docs/demo/result-light.png" width="820" alt="tmux-batch answering three commands, the second of which fails">
+    <img src="https://raw.githubusercontent.com/elfenomenokim/tmux-batch/main/docs/demo/result.png" width="820" alt="tmux-batch answering three commands, the second of which fails">
   </picture>
 </p>
 

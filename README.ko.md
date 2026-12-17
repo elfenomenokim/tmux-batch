@@ -21,7 +21,7 @@ Apple M5 Pro, tmux 3.5a에서 30회 측정했습니다([docs/bench/result.json](
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elfenomenokim/tmux-batch/main/docs/demo/result-dark.png">
-    <img src="https://raw.githubusercontent.com/elfenomenokim/tmux-batch/main/docs/demo/result-light.png" width="820" alt="명령 3개 중 두 번째가 실패해도 결과가 명령별로 나오는 tmux-batch 출력">
+    <img src="https://raw.githubusercontent.com/elfenomenokim/tmux-batch/main/docs/demo/result.png" width="820" alt="명령 3개 중 두 번째가 실패해도 결과가 명령별로 나오는 tmux-batch 출력">
   </picture>
 </p>
 
