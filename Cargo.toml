@@ -1,0 +1,26 @@
+[package]
+name = "tmux-batch"
+version = "0.1.0"
+edition = "2021"
+description = "A command-line tool and library that runs several tmux commands in one tmux exec and returns each command's result"
+license = "MIT"
+repository = "https://github.com/elfenomenokim/tmux-batch"
+readme = "README.md"
+publish = false
+
+[workspace]
+
+[lib]
+name = "tmux_batch"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tmux-batch"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = "1"
+
+[profile.release]
+lto = "thin"
+codegen-units = 4

@@ -1,0 +1,11 @@
+$ cat request.json
+{"socket":"s","commands":[
+ ["display-message","-p","#{session_name}"],
+ ["capture-pane","-p","-t","%9"],
+ ["capture-pane","-p","-t","%0"]]}
+
+$ tmux-batch < request.json    # one line, wrapped here
+{"results":[
+ {"rc":0,"stderr":"","stdout":"demo\n"},
+ {"rc":1,"stderr":"can't find pane: %9\n","stdout":""},
+ {"rc":0,"stderr":"","stdout":"build passed\n\n\n\n\n\n"}]}

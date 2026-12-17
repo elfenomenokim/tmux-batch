@@ -1,0 +1,29 @@
+{
+  "name": "tmux-batch",
+  "sentence": "A command-line tool and Rust library that runs several tmux commands in one exec and returns each command's own result.",
+  "tag": "RUST · TMUX",
+  "terminal": [
+    "$ tmux-batch < request.json",
+    "{\"results\":[",
+    "  {\"rc\":0,\"stdout\":\"demo\\n\"},",
+    "  {\"rc\":1,\"stderr\":\"can't find pane: %9\\n\"}]}"
+  ],
+  "metric": {
+    "kind": "json",
+    "source": "docs/bench/result.json",
+    "title": "Capture 20 panes",
+    "basis": "M5 Pro · median of 30 runs",
+    "unit": "ms",
+    "precision": 1,
+    "items": [
+      {
+        "label": "tmux-batch",
+        "path": "tmux_batch.median_ms"
+      },
+      {
+        "label": "20 tmux execs",
+        "path": "separate_execs.median_ms"
+      }
+    ]
+  }
+}
