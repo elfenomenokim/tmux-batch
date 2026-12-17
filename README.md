@@ -95,7 +95,7 @@ sends it again in smaller pieces and only the bad command fails.
 
 ```mermaid
 flowchart LR
-    A["commands: c1, c2, c3"] --> B["one exec: c1 ; marker ; c2 ; marker ; c3 ; marker"]
+    A["commands: c1, c2, c3"] --> B["one exec: marker ; c1 ; marker ; c2 ; marker ; c3 ; marker"]
     B --> C{"did tmux stop early?"}
     C -- no --> D["split stdout at markers"]
     C -- "yes, at c2" --> E["c1 is done, c2 gets rc and stderr"]
